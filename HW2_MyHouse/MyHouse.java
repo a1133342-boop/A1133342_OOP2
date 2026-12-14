@@ -186,8 +186,8 @@ class MyHousePanel extends JPanel {
         g.setColor(Color.BLACK);
         g.setFont(new Font("微軟正黑體", Font.PLAIN, 14));
 
-        g.drawString("學號：請填入學號", 15, 385);
-        g.drawString("姓名：請填入姓名", 330, 385);
+        g.drawString("學號：A1133342", 15, 385);
+        g.drawString("姓名：張卉", 330, 385);
 
     }
 }
